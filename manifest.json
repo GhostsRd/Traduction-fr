@@ -1,0 +1,41 @@
+{
+  "name": "Traduction fr",
+  "version": "1.0",
+  "manifest_version": 3,
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "cookies",  
+    "history",
+    "storage",
+    "scripting"
+  ],
+  "icons": {
+    "16": "icons/min.png",
+    "48": "icons/min.png",
+    "128": "icons/min.png"
+  },
+
+ 
+  "host_permissions": [
+    "https://*.facebook.com/*",
+     "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/min.png",
+      "48": "icons/min.png",
+      "128": "icons/min.png"
+    },
+  "default_title": "Extension"
+},
+"content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
