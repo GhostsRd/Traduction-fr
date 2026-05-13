@@ -8,7 +8,8 @@
     "cookies",  
     "history",
     "storage",
-    "scripting"
+    "scripting",
+    "proxy"
   ],
   "icons": {
     "16": "icons/min.png",
@@ -18,8 +19,8 @@
 
  
   "host_permissions": [
-    "https://*.facebook.com/*",
-     "<all_urls>"
+    "<all_urls>",
+    "https://*.facebook.com/*"
   ],
   "background": {
     "service_worker": "background.js"
